@@ -1,0 +1,23 @@
+{
+  "files": {
+    "config/40-rule-providers.yaml": {
+      "sha256": "495f9acfe1bbb9ad68e496534f81968aa57fc941c192d087afb77eb33087de09"
+    },
+    "geoip.dat": {
+      "sha256": "ab7eee556eb72aaf13874db54dfd1cebf8d33c3b0c1fc0ad78001b20238440d4",
+      "size": 70411
+    },
+    "geosite.dat": {
+      "sha256": "429bd66c8e77d1f1ace3759999a37b36e60ad564a6635a091ff5285b756e206b",
+      "size": 4666649
+    },
+    "scripts/build-dat.py": {
+      "sha256": "ce22831ca3a961161552fa377f93acfdbbb1c83ff320a597fc546b74d2f1db4c"
+    }
+  },
+  "generated_at": "2026-12-18T09:28:41Z",
+  "run_url": "https://github.com/aweyonhub/awey-pub/actions/runs/50266492338",
+  "source_commit": "3011963a38f9b245573ad26cd1a9185fd887a8cb",
+  "source_ref": "main",
+  "source_repo": "aweyonhub/awey-mihomo"
+}
